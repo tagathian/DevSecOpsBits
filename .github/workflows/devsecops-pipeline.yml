@@ -5,7 +5,7 @@ name: DevSecOps Pipeline
 #
 # Each stage produces an artifact report so findings can be reviewed even
 # if a later stage fails. In Part 2 of this series, these reports become
-# the input for the Claude Code AI remediation step. ...
+# the input for the Claude Code AI remediation step run 
 
 on:
   push:
